@@ -1,0 +1,9 @@
+{
+  "name": "ParkFinder PWA",
+  "short_name": "ParkFinder",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0d6efd",
+  "description": "Aplicación para localizar un vehículo aparcado con geolocalización en tiempo real."
+}
